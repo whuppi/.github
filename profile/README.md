@@ -1,12 +1,16 @@
-## Hi there 👋
-
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="glossy-dark-web-min.webp">
+  <source media="(prefers-color-scheme: light)" srcset="glossy-web-min.webp">
+  <img alt="whuppi — different hats, same wis." src="glossy-web-min.webp" width="100%">
+</picture>
+<br />
+<p align="center">
+  <b>different hats. same wis.</b>
+</p>
+<p align="center">
+  whuppi is where all my projects live.
+</p>
+<p align="center">
+  apps, tools, experiments, little characters, big side quests —
+  it all ends up here eventually.
+</p>
