@@ -1,16 +1,11 @@
-<table>
-  <tr>
-    <td width="70%" valign="middle">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="glossy-dark-web-min.webp">
-        <source media="(prefers-color-scheme: light)" srcset="glossy-web-min.webp">
-        <img alt="whuppi — different hats, same wis." src="glossy-web-min.webp" width="100%">
-      </picture>
-    </td>
-    <td width=30%" align="center" valign="middle">
-      <h3>different hats. same wis.</h3>
-      <p>whuppi is where all my projects live.</p>
-      <p>apps, tools, experiments, little characters, big side quests.</p>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)"  srcset="org-banner-dark-web-min.webp">
+    <source media="(prefers-color-scheme: light)" srcset="org-banner-light-web-min.webp">
+    <img alt="whuppi — different hats, same wis." src="org-banner-light-web-min.webp" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  whuppi is where all my projects live: apps, tools, experiments, little characters, big side quests.
+</p>
