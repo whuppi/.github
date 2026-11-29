@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest something new or a change
+labels: [feature]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What do you want to do?
+      description: The task you want to do and what stops you today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: How you imagine it working. An example call or a sketch is welcome.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What have you tried?
+      description: Other ways you tried, and why they do not work for you.
